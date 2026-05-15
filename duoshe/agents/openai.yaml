@@ -1,0 +1,4 @@
+interface:
+  display_name: "夺舍 (Duoshe)"
+  short_description: "Analyze papers and expand research ideas"
+  default_prompt: "Use $duoshe to analyze these papers and propose grounded research idea extensions."
